@@ -1,3 +1,71 @@
-h1 {
-    color: blue
+.custom-navbar {
+    background-color: #004777;
+    border-bottom: 10px solid #002d4c;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.custom-navtitle {
+    font-family: 'Arvo', 'Rockwell', Georgia, serif;
+    font-weight: 700;
+    font-size: 1.85rem;
+    color: #ffffff !important; /*Overwrites bootstrap dark text */
+    letter-spacing: 0.3px;
+}
+
+.custom-home-btn {
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    font-weight: 600;
+    padding: 0.45rem 1.25rem;
+    border-radius: 4px;
+    transition: background-color 0.15s ease-in-out, color 0.15s ease-in-out;
+}
+
+.custom-home-btn:hover {
+    background-color: #ffffff;
+    color: #004777;
+}
+
+
+.navigation-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 240px;
+    padding: 1.5rem 1.25rem 1.75rem;
+    background-color: #004777;
+    border-bottom: 8px solid #002d4c;
+    color: #ffffff;
+    text-decoration: none;
+    transition: background-color 0.15s ease-in-out, transform 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.navigation-card:hover {
+    background-color: #00558f;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 45, 76, 0.25);
+}
+
+.card-label {
+    font-size: 1.7rem;
+    font-weight: 400;
+    text-align: center;
+}
+
+
+.card-icon-slot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 115px;
+    width: 100%;
+}
+
+.card-icon {
+    max-height: 105px;
+    max-width: 105px;
+    object-fit: contain;
 }
