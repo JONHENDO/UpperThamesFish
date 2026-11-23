@@ -1,6 +1,36 @@
 {% extends "base.html" %}
+{% block title %}Home - Freshwater Fish Visualisations Upper Thames{% endblock %}
 
 {% block content %}
-<h1>Hello</h1>
+
+    <div class="row cards-row">
+        <div class="col">
+            <a href="/map/" class="card navigation-card">
+                <span class="card-label">Interactive Map</span>
+                <div class="card-icon-slot">
+                    <img src="/static/img/map_icon.png" alt="" class="card-icon">
+                </div>
+            </a>
+        </div>
+
+        <div class="col">
+            <a href="/line/" class="card navigation-card">
+                <span class="card-label">Line Graph</span>
+                <div class="card-icon-slot">
+                    <img src="/static/img/line_icon.png" alt="" class="card-icon">
+                </div>
+            </a>
+        </div>
+
+        <div class="col">
+            <a href="/bar/" class="card navigation-card">
+                <span class="card-label">Bar Graph</span>
+                <div class="card-icon-slot">
+                    <img src="/static/img/bar_icon.png" alt="" class="card-icon">
+                </div>
+            </a>
+        </div>
+    </div>
+
 
 {% endblock %}
