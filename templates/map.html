@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Survey Station Map - Upper Thames{% endblock %}
+
+{% block content %}
+<div class="map-header">
+    <h2>Upper Thames Survey Stations</h2>
+    <h5>Hover over any plotted station point on the map below to view its name.</h5>
+</div>
+
+<div id="map-chart"></div>
+
+<script src="/static/js/map.js"></script>
+{% endblock %}
