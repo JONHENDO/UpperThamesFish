@@ -115,3 +115,15 @@
     padding-right: 1rem;
     padding-bottom: 1rem;
 }
+
+.line-header {
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem; 
+}
+
+#line-chart {
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-bottom: 1rem;
+}
