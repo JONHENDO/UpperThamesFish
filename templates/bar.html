@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Species Breakdown Bar Chart - Upper Thames{% endblock %}
+
+{% block content %}
+<div class="bar-header">
+    <h2>Species Catch Breakdown</h2>
+    <h5>Hover over any bar below to view the species name, total catch count, and share of all fish recorded.</h5>
+</div>
+
+<div id="bar-chart"></div>
+
+<script src="/static/js/bar.js"></script>
+{% endblock %}

@@ -15,6 +15,11 @@ def map_view():
 def line_view():
     return render_template("line.html")
 
+
+@app.route("/bar/")
+def bar_view():
+    return render_template("bar.html")
+
 @app.route("/api/fish", methods=["GET"])
 def get_fish():
     with open("data/upper_thames_fish.json", encoding="utf-8") as f:
